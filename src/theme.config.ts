@@ -102,21 +102,13 @@ export default defineConfig({
         color: "#00c3ff",
         links: [
         {
-            url: "https://www.lizs.top",
+            url: "https://blog.lizishuo.cn/",
             title: "test19124's Blog",
             desc: "嘻嘻嘻西~",
             author: "test19124",
-            avatar: "https://www.lizs.top/assets/avatar.avif",
+            avatar: "https://blog.lizishuo.cn/_astro/avatar.CPru0bN6_Z2rbSDU.avif",
             color: "var(--color-pink)",
         },
-        {
-            url: "https://www.kaitaku.xyz/",
-            title: "zkz098's blog",
-            desc: "一个萌新的学习笔记",
-            author: "zkz098",
-            avatar: "https://www.kaitaku.xyz/assets/avatar.avif",
-            color: "#00BFFF"
-        },       
         ],
     },
 });

@@ -168,21 +168,21 @@
     <div class="actions">
       <button
         class="action-btn"
-        style="mask-image: url({copied
+        style="mask-image: url('{copied
           ? CheckFill.src
-          : FileCopyFill.src}); -webkit-mask-image: url({copied
+          : FileCopyFill.src}'); -webkit-mask-image: url('{copied
           ? CheckFill.src
-          : FileCopyFill.src});"
+          : FileCopyFill.src}');"
         onclick={copyCode}
         aria-label="Copy code"
       ></button>
       <button
         class="action-btn"
-        style="mask-image: url({isFullscreen
+        style="mask-image: url('{isFullscreen
           ? FullscreenExitLine.src
-          : FullscreenLine.src}); -webkit-mask-image: url({isFullscreen
+          : FullscreenLine.src}'); -webkit-mask-image: url('{isFullscreen
           ? FullscreenExitLine.src
-          : FullscreenLine.src});"
+          : FullscreenLine.src}');"
         onclick={toggleFullscreen}
         aria-label={isFullscreen ? "Exit fullscreen" : "Enter fullscreen"}
       ></button>
@@ -201,11 +201,11 @@
     {#if shouldShowCollapse && !isFullscreen}
       <button
         class="collapse-btn"
-        style="mask-image: url({isCollapsed
+        style="mask-image: url('{isCollapsed
           ? ArrowDownSLine.src
-          : ArrowUpSLine.src}); -webkit-mask-image: url({isCollapsed
+          : ArrowUpSLine.src}'); -webkit-mask-image: url('{isCollapsed
           ? ArrowDownSLine.src
-          : ArrowUpSLine.src});"
+          : ArrowUpSLine.src}');"
         onclick={toggleCollapse}
         aria-label={isCollapsed ? "Expand code" : "Collapse code"}
       ></button>
