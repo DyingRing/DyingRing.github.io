@@ -63,6 +63,7 @@
     "remark-math": "^6.0.0",
     "remark-ruby-directive": "^0.3.0",
     "svelte": "^5.55.4",
+    "three": "^0.187.0",
     "typescript": "^6.0.3",
     "unist-util-visit": "^5.1.0",
     "unocss-inline": "^0.1.4",

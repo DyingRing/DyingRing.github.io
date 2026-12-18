@@ -150,6 +150,7 @@ const widgetPosts = createWidgetPosts(posts);
 
 // Import custom elements definitions
 import CodeBlock from "@/components/CodeBlock.svelte";
+import McSchematic from "@/components/McSchematic.svelte";
 import ImageZoom from "@/components/ImageZoom.svelte";
 import SearchPage from "@/components/search/SearchPage.svelte";
 ---
@@ -315,6 +316,7 @@ import SearchPage from "@/components/search/SearchPage.svelte";
     </script>
     <div class="hidden">
       <CodeBlock client:idle />
+      <McSchematic client:idle />
       <ImageZoom client:idle />
     </div>
     <FloatingToolbar client:idle nyxPlayer={themeConfig.nyxPlayer} />
